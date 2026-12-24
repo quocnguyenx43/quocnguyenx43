@@ -14,6 +14,7 @@ I have a BSc in Data Science from the [University of Information Technology - VN
 
 - [SmartAlert](https://github.com/quocnguyenx43/SmartAlert): real-time alert pipeline for an AI-powered Video Management System.
 - [Claude Session Outline for Orca](https://github.com/quocnguyenx43/orca-claude-session-outline) (just for fun): sidebar plugin that outlines a Claude Code session.
+- Lowkey cooking some private projects rn, going public soon...
 
 **Tech:** Python, PyTorch, LangGraph, vLLM, RAG, MCP, FastAPI, Docker, Kubernetes.
 
