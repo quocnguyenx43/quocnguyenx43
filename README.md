@@ -1,23 +1,38 @@
-## Hi there, I'm Vuong-Quoc Nguyen Huynh👋🏼💪🏼
+## Hi there, I'm Vuong-Quoc Huynh Nguyen (Nguyễn Huỳnh Vương Quốc)👋🏼💪🏼
 
-I'm now studying Data Science at <a href="https://en.uit.edu.vn/" target="_blank">University of Information Technology - VNUHCM, Vietnam</a>. I'm an individual seeking wide-range knowledge and also looking for good data. 😝
+**AI Engineer / Research Engineer**
 
+I have a BSc in Data Science from the [University of Information Technology - VNUHCM](https://en.uit.edu.vn/) (2024).
+
+**Research & Engineering Focus:** Agentic AI, Multimedia Content Verification and Trustworthy AI for Social Media Content.
+
+**Publication:**
+
+- **Vuong-Quoc Huynh Nguyen**, Bao-Khanh Phuoc Truong, Anh Hoang Tran, Duong Tien Pham, Son T. Luu, and Trong-Hop Do. "Abnormal job postings detection with explanation on Vietnamese job hunter platforms." *Neural Computing and Applications*, vol. 38, no. 11, article 445, Springer, 2026. DOI: [10.1007/s00521-026-12153-5](https://doi.org/10.1007/s00521-026-12153-5). [[Code and dataset access]](https://github.com/quocnguyenx43/ViReCAX)
+
+**Selected projects:**
+
+- [ViReCAX](https://github.com/quocnguyenx43/ViReCAX): dataset of 12,054 annotated Vietnamese job postings, with baseline models and online learning experiments.
+- [Claude Session Outline for Orca](https://github.com/quocnguyenx43/orca-claude-session-outline): sidebar plugin that outlines a Claude Code session.
+- [SmartAlert](https://github.com/quocnguyenx43/SmartAlert): real-time alert pipeline for an AI-powered Video Management System.
+
+**Tech:** Python, SQL, LangGraph, LangChain, PyTorch, vLLM, FastAPI, Spark, Kafka, Airflow, MLflow, Docker, Kubernetes, ClickHouse, Google Cloud.
 
 You can connect with me on:
 
 **Professional Contact:**
 
-- [Gmail](mailto:quocnguyenx43@gmail.com)
-- [LinkedIn](https://www.linkedin.com/in/quocnguyenx43)
+- ![](https://cdn.simpleicons.org/gmail) [Gmail](mailto:quocnguyenx43@gmail.com)
+- ![](https://img.icons8.com/color/48/linkedin.png) [LinkedIn](https://www.linkedin.com/in/quocnguyenx43)
 
 **Social Media:**
 
-- [Facebook](https://www.facebook.com/43xquocnguyen)
-- [Instagram](https://www.instagram.com/alannguyen_0403)
-- [Threads](https://www.threads.net/alannguyen_0403)
-- [Twitter](https://twitter.com/quocnguyenx43)
+- ![](https://cdn.simpleicons.org/facebook) [Facebook](https://www.facebook.com/43xquocnguyen)
+- ![](https://cdn.simpleicons.org/instagram) [Instagram](https://www.instagram.com/alannguyen_0403)
+- ![](https://cdn.simpleicons.org/threads/888888) [Threads](https://www.threads.net/alannguyen_0403)
+- ![](https://cdn.simpleicons.org/x/888888) [Twitter](https://twitter.com/quocnguyenx43)
 
 **Other Platforms:**
 
-- [Kaggle](https://www.kaggle.com/quocnguyenx43)
-- [YouTube Channel](https://www.youtube.com/channel/UCIqWO9LadIMAj64ScRjvUkw) (Coming soon ...)
+- ![](https://cdn.simpleicons.org/kaggle) [Kaggle](https://www.kaggle.com/quocnguyenx43)
+- ![](https://cdn.simpleicons.org/youtube) [YouTube Channel](https://www.youtube.com/channel/UCIqWO9LadIMAj64ScRjvUkw) (Coming soon ...)
