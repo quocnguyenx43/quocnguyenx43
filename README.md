@@ -6,15 +6,14 @@ I have a BSc in Data Science from the [University of Information Technology - VN
 
 **Research & Engineering Focus:** Agentic AI, Multimedia Content Verification and Trustworthy AI for Social Media Content.
 
-**Publication:**
+**Publications:**
 
 - **Vuong-Quoc Huynh Nguyen**, Bao-Khanh Phuoc Truong, Anh Hoang Tran, Duong Tien Pham, Son T. Luu, and Trong-Hop Do. "Abnormal job postings detection with explanation on Vietnamese job hunter platforms." *Neural Computing and Applications*, vol. 38, no. 11, article 445, Springer, 2026. DOI: [10.1007/s00521-026-12153-5](https://doi.org/10.1007/s00521-026-12153-5). [[Code and dataset access]](https://github.com/quocnguyenx43/ViReCAX)
 
-**Selected projects:**
+**Additional projects:**
 
-- [ViReCAX](https://github.com/quocnguyenx43/ViReCAX): dataset of 12,054 annotated Vietnamese job postings, with baseline models and online learning experiments.
-- [Claude Session Outline for Orca](https://github.com/quocnguyenx43/orca-claude-session-outline): sidebar plugin that outlines a Claude Code session.
 - [SmartAlert](https://github.com/quocnguyenx43/SmartAlert): real-time alert pipeline for an AI-powered Video Management System.
+- [Claude Session Outline for Orca](https://github.com/quocnguyenx43/orca-claude-session-outline) (just for fun): sidebar plugin that outlines a Claude Code session.
 
 **Tech:** Python, SQL, LangGraph, LangChain, PyTorch, vLLM, FastAPI, Spark, Kafka, Airflow, MLflow, Docker, Kubernetes, ClickHouse, Google Cloud.
 
