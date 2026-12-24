@@ -26,6 +26,7 @@ You can connect with me on:
 
 **Academic Profile:**
 
+- ![](https://cdn.simpleicons.org/googlescholar?size=16) [Google Scholar](https://scholar.google.com/citations?user=3Jnimq8AAAAJ&hl=en)
 - ![](https://cdn.simpleicons.org/orcid?size=16) [ORCID](https://orcid.org/0009-0004-3776-4968)
 
 **Social Media:**
