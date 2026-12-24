@@ -25,6 +25,10 @@ You can connect with me on:
 - ![](https://cdn.simpleicons.org/gmail?size=16) [Gmail](mailto:quocnguyenx43@gmail.com)
 - ![](https://img.icons8.com/color/16/linkedin.png) [LinkedIn](https://www.linkedin.com/in/quocnguyenx43)
 
+**Academic Profile:**
+
+- ![](https://cdn.simpleicons.org/orcid?size=16) [ORCID](https://orcid.org/0009-0004-3776-4968)
+
 **Social Media:**
 
 - ![](https://cdn.simpleicons.org/facebook?size=16) [Facebook](https://www.facebook.com/43xquocnguyen)
