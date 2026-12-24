@@ -30,7 +30,7 @@ You can connect with me on:
 - ![](https://cdn.simpleicons.org/facebook?size=16) [Facebook](https://www.facebook.com/43xquocnguyen)
 - ![](https://cdn.simpleicons.org/instagram?size=16) [Instagram](https://www.instagram.com/alannguyen_0403)
 - ![](https://cdn.simpleicons.org/threads/888888?size=16) [Threads](https://www.threads.net/alannguyen_0403)
-- ![](https://cdn.simpleicons.org/x/888888?size=16) [Twitter](https://twitter.com/quocnguyenx43)
+- ![](https://cdn.simpleicons.org/x/888888?size=16) [X](https://x.com/quocnguyenx43)
 
 **Other Platforms:**
 
