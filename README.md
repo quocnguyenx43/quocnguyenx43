@@ -22,17 +22,17 @@ You can connect with me on:
 
 **Professional Contact:**
 
-- ![](https://cdn.simpleicons.org/gmail) [Gmail](mailto:quocnguyenx43@gmail.com)
-- ![](https://img.icons8.com/color/48/linkedin.png) [LinkedIn](https://www.linkedin.com/in/quocnguyenx43)
+- ![](https://cdn.simpleicons.org/gmail?size=16) [Gmail](mailto:quocnguyenx43@gmail.com)
+- ![](https://img.icons8.com/color/16/linkedin.png) [LinkedIn](https://www.linkedin.com/in/quocnguyenx43)
 
 **Social Media:**
 
-- ![](https://cdn.simpleicons.org/facebook) [Facebook](https://www.facebook.com/43xquocnguyen)
-- ![](https://cdn.simpleicons.org/instagram) [Instagram](https://www.instagram.com/alannguyen_0403)
-- ![](https://cdn.simpleicons.org/threads/888888) [Threads](https://www.threads.net/alannguyen_0403)
-- ![](https://cdn.simpleicons.org/x/888888) [Twitter](https://twitter.com/quocnguyenx43)
+- ![](https://cdn.simpleicons.org/facebook?size=16) [Facebook](https://www.facebook.com/43xquocnguyen)
+- ![](https://cdn.simpleicons.org/instagram?size=16) [Instagram](https://www.instagram.com/alannguyen_0403)
+- ![](https://cdn.simpleicons.org/threads/888888?size=16) [Threads](https://www.threads.net/alannguyen_0403)
+- ![](https://cdn.simpleicons.org/x/888888?size=16) [Twitter](https://twitter.com/quocnguyenx43)
 
 **Other Platforms:**
 
-- ![](https://cdn.simpleicons.org/kaggle) [Kaggle](https://www.kaggle.com/quocnguyenx43)
-- ![](https://cdn.simpleicons.org/youtube) [YouTube Channel](https://www.youtube.com/channel/UCIqWO9LadIMAj64ScRjvUkw) (Coming soon ...)
+- ![](https://cdn.simpleicons.org/kaggle?size=16) [Kaggle](https://www.kaggle.com/quocnguyenx43)
+- ![](https://cdn.simpleicons.org/youtube?size=16) [YouTube Channel](https://www.youtube.com/channel/UCIqWO9LadIMAj64ScRjvUkw) (Coming soon ...)
