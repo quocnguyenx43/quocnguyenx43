@@ -2,6 +2,8 @@
 
 **AI Engineer / Research Engineer**
 
+**Portfolio:** [quocnguyenx43.vercel.app](https://quocnguyenx43.vercel.app)
+
 I have a BSc in Data Science from the [University of Information Technology - VNUHCM](https://en.uit.edu.vn/) (2024).
 
 **Research & Engineering Focus:** Agentic AI, Multimedia Content Verification and Trustworthy AI for Social Media Content.
