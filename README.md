@@ -18,11 +18,14 @@
 
 ### Featured Projects
 
-- [`ViReCAX`](https://github.com/quocnguyenx43/ViReCAX) — 12,054 Vietnamese job postings for detecting and explaining abnormal ones. [Paper, 2026](https://doi.org/10.1007/s00521-026-12153-5)
-- [`SmartAlert`](https://github.com/quocnguyenx43/SmartAlert) — Real-time alert pipeline for an AI-powered Video Management System.
-- [`onceover`](https://github.com/quocnguyenx43/onceover) — Mac app that shows your English mistakes while you write, and lets you type the fix yourself.
-- [`tienbay`](https://github.com/quocnguyenx43/tienbay) — Turns iPhone bank notifications into a table you own, open to AI agents over MCP.
+**[ViReCAX](https://github.com/quocnguyenx43/ViReCAX)** · [Paper](https://doi.org/10.1007/s00521-026-12153-5), Neural Computing and Applications, 2026, first author<br>
+Finds abnormal Vietnamese job postings and explains why. I led the 8-member team that labeled 12,054 postings.
 
-### Core Tech Stack
+**[SmartAlert](https://github.com/quocnguyenx43/SmartAlert)**<br>
+Sends AI camera detections to a live dashboard, searches faces by vector, and flags sudden bursts of events.
 
-`Python` · `PyTorch` · `Transformers` · `LangGraph` · `LangChain` · `MCP` · `RAG` · `vLLM` · `Qdrant` · `ClickHouse` · `Langfuse` · `MLflow` · `FastAPI`
+**[Onceover](https://github.com/quocnguyenx43/onceover)** · [Download for Mac](https://getonceover.pages.dev)<br>
+Shows your English mistakes while you write, and lets you type the fix yourself. Runs fully on your Mac.
+
+**[tienbay](https://github.com/quocnguyenx43/tienbay)** · [Website](https://quocnguyenx43.github.io/tienbay/)<br>
+An AI model reads your bank notifications into a table you own, and your AI agents can query it.
